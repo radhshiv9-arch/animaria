@@ -71,7 +71,7 @@ npm run preview
 
 ## 📂 Repository Structure
 
-\\\	ext
+```text
 animaria/
 ├── .github/                       # Issue/PR templates and CI workflows
 │   ├── ISSUE_TEMPLATE/
@@ -96,7 +96,7 @@ animaria/
 ├── index.html                     # Application entry HTML
 ├── package.json                   # Manifest & scripts
 └── vite.config.ts                 # Vite configuration & singlefile plugin
-\\\
+```
 
 For detailed module responsibilities, see [PROJECT_STRUCTURE.md](./docs/PROJECT_STRUCTURE.md).
 
